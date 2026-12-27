@@ -1,0 +1,23 @@
+SIREN - credits and licences
+
+Movement recorded from real people (fitted to her body, changed)
+  Walk, arms: Open Motion Project by ACCAD/The Ohio State University is licensed under a Creative Commons Attribution 3.0
+    Unported License. https://accad.osu.edu/research/motion-lab/system-data
+    https://creativecommons.org/licenses/by/3.0/   Take used: Female1_B03_Walk1. Changed: only the arms are taken, scaled and retimed.
+  Walk and jog, arms of the run: Brazil Locomotion Dataset, Federal University of Santa Catarina (UFSC), TecMidia.
+    https://tecmidia.ufsc.br/en/locomotion-dataset/
+    Takes used: F_style_Walk_004, F_neutral_Run_003. Free to use, also in products that are sold; the data itself may not be sold on.
+  Legs of the run and the sprint: animation from the Unreal Engine templates by Epic Games, used under the Unreal Engine EULA,
+    for this Unreal Engine product only.
+
+Lettering
+  Marcellus, Copyright (c) 2012 by Brian J. Bonislawsky DBA Astigmatic (AOETI), SIL Open Font License 1.1
+  Barlow Semi Condensed, Copyright 2017 The Barlow Project Authors, SIL Open Font License 1.1
+  The licence texts are in the folder "licenses".
+
+Engine
+  SirenWorld uses Unreal(R) Engine. Unreal(R) is a trademark or registered trademark of Epic Games, Inc. in the United States of
+  America and elsewhere. Unreal(R) Engine, Copyright 1998 - 2026, Epic Games, Inc. All rights reserved.
+  Portions of this software are copyright (c) The FreeType Project (http://www.freetype.org). All rights reserved.
+
+Character, world, textures, sounds, music and code were made for this project.
